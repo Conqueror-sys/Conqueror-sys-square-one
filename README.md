@@ -1,4 +1,4 @@
-# Conquerer-sys-square-one
+# Conqueror-sys-square-one
 **Name:** Yajur
 **Roll Number:**  260101111
 
